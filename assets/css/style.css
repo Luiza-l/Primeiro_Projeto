@@ -37,10 +37,13 @@ main h1{
     text-align: center;
     color: rgb(251, 255, 0);
     padding: 20px;
+    font-size: 40pt;
+    margin-top: 15px;
 }
 
 main h2{
     padding-left: 20px;
+    font-size: 25pt;
 }
 
 main p{
@@ -50,13 +53,14 @@ main p{
 
 footer{
     background-color: rgb(57, 56, 71);
+    padding: 20px;
     position: fixed;
     bottom: 0;
     width: 100%;
-    padding: 15px;
+    text-align: center;
 }
 
 footer p{
     text-align: center;
-    
+    color: rgb(251, 255, 0) ;
 }
